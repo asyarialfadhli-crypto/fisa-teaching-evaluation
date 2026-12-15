@@ -24,30 +24,30 @@
     }
     .container {
       max-width: 860px;
-      margin: 32px auto;
-      padding: 0 16px;
+      margin: 24px auto;
+      padding: 0 14px;
     }
     .header-card, .section-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 24px;
-      margin-bottom: 18px;
+      padding: 20px;
+      margin-bottom: 16px;
       box-shadow: 0 2px 8px rgba(0,0,0,0.03);
     }
     .header-card {
       border-top: 6px solid var(--primary);
     }
-    h1 { margin: 0 0 6px; font-size: 1.5rem; color: var(--primary); }
-    .subtitle { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    h1 { margin: 0 0 6px; font-size: 1.35rem; color: var(--primary); }
+    .subtitle { margin: 0; color: var(--muted); font-size: 0.9rem; }
     h2 {
-      margin: 0 0 16px;
-      font-size: 1.1rem;
+      margin: 0 0 14px;
+      font-size: 1.05rem;
       padding-bottom: 8px;
       border-bottom: 1px solid var(--border);
       color: var(--primary);
     }
-    .field { margin-bottom: 16px; }
+    .field { margin-bottom: 14px; }
     label.field-label {
       display: block;
       font-weight: 600;
@@ -62,29 +62,23 @@
       background: #fff;
     }
     .likert-item {
-      padding: 14px 0;
+      padding: 12px 0;
       border-bottom: 1px dashed #e5e7eb;
     }
     .likert-item:last-child { border-bottom: none; }
-    .q-text { font-weight: 500; margin-bottom: 10px; }
-    .scale-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .scale-note { font-size: 0.8rem; color: var(--muted); }
+    .q-text { font-weight: 500; margin-bottom: 8px; font-size: 0.95rem; }
+    .scale-note { font-size: 0.8rem; color: var(--muted); display: block; margin-bottom: 6px; }
     .options {
       display: flex;
-      gap: 10px;
+      gap: 8px;
       flex-wrap: wrap;
+      margin: 6px 0;
     }
     .opt {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
-      padding: 6px 12px;
+      gap: 4px;
+      padding: 6px 10px;
       border: 1px solid var(--border);
       border-radius: 8px;
       cursor: pointer;
@@ -99,6 +93,7 @@
       font-size: 1rem;
       font-weight: 600;
       cursor: pointer;
+      width: 100%;
     }
     button:hover { background: var(--primary-hover); }
     button:disabled { opacity: 0.6; cursor: not-allowed; }
@@ -173,8 +168,252 @@
         </div>
       </div>
 
-      <div id="questionsContainer"></div>
+      <!-- 1. ASSISTANCE TO STUDENT -->
+      <div class="section-card">
+        <h2>ASSISTANCE TO STUDENT</h2>
+        <div class="likert-item">
+          <div class="q-text">1. [The lecturer actively invite questions / Pensyarah menggalakkan pelajar bertanya soalan]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q1" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q1" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q1" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q1" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q1" value="5" /> 5</label>
+          </div>
+        </div>
+        <div class="likert-item">
+          <div class="q-text">2. [The lecturer answer questions posed clearly / Pensyarah menjawab soalan yang dikemukan dengan jelas]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q2" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q2" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q2" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q2" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q2" value="5" /> 5</label>
+          </div>
+        </div>
+        <div class="likert-item">
+          <div class="q-text">3. [The lecturer provides assistance when needed / Pensyarah memberikan bantuan apabila diperlukan]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q3" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q3" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q3" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q3" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q3" value="5" /> 5</label>
+          </div>
+        </div>
+        <div class="likert-item">
+          <div class="q-text">4. [The lecturer provide time for follow-up / Pensyarah menyediakan masa untuk sesi suslan]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q4" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q4" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q4" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q4" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q4" value="5" /> 5</label>
+          </div>
+        </div>
+        <div class="likert-item">
+          <div class="q-text">5. [The lecturer provide reference materials or lecturer notes / Pensyarah menyediakan bahan rujukan atau nota kuliah]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q5" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q5" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q5" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q5" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q5" value="5" /> 5</label>
+          </div>
+        </div>
+      </div>
 
+      <!-- 2. CLASSROOM MANAGEMENT -->
+      <div class="section-card">
+        <h2>CLASSROOM MANAGEMENT</h2>
+        <div class="likert-item">
+          <div class="q-text">1. [The class begin on time / Kelas dimulakan tepat pada masanya]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q6" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q6" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q6" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q6" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q6" value="5" /> 5</label>
+          </div>
+        </div>
+        <div class="likert-item">
+          <div class="q-text">2. [All equipment and facilities working properly / Segala peralatan dan kemudahan berfungsi dengan baik]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q7" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q7" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q7" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q7" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q7" value="5" /> 5</label>
+          </div>
+        </div>
+        <div class="likert-item">
+          <div class="q-text">3. [The environment of the lecturer room is clean and tidy / Keadaan persekitaran bilik kuliah dalam keadaan bersih dan kemas]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q8" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q8" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q8" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q8" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q8" value="5" /> 5</label>
+          </div>
+        </div>
+        <div class="likert-item">
+          <div class="q-text">4. [Tools and equipment in the lecture room are functional and in good condition / Alatan dan kelengkapan di dalam bilik kuliah berfungsi dan berada dalam keadaan yang baik]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q9" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q9" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q9" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q9" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q9" value="5" /> 5</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. TEACHING-LEARNING EFFECTIVENESS -->
+      <div class="section-card">
+        <h2>TEACHING–LEARNING EFFECTIVENESS</h2>
+        <div class="likert-item">
+          <div class="q-text">1. [The content of this course syllabus is related to my field of study / Kandungan silibus kursus ini berkaitan dengan bidang pengajian saya.]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q10" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q10" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q10" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q10" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q10" value="5" /> 5</label>
+          </div>
+        </div>
+        <div class="likert-item">
+          <div class="q-text">2. [My skill level and knowledge of this course improved / Tahap kemahiran dan pengetahuan saya dalam kursus ini telah meningkat.]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q11" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q11" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q11" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q11" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q11" value="5" /> 5</label>
+          </div>
+        </div>
+        <div class="likert-item">
+          <div class="q-text">3. [The content of this course is in line with the current job demands / Kandungan kursus ini selaras dengan keperluan pekerjaan semasa.]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q12" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q12" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q12" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q12" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q12" value="5" /> 5</label>
+          </div>
+        </div>
+        <div class="likert-item">
+          <div class="q-text">4. [The class meets my expectations / Kelas ini memenuhi jangkaan saya.]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q13" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q13" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q13" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q13" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q13" value="5" /> 5</label>
+          </div>
+        </div>
+        <div class="likert-item">
+          <div class="q-text">5. [The level of instruction is appropriate / Tahap pengajaran adalah sesuai.]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q14" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q14" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q14" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q14" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q14" value="5" /> 5</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. PROFESSIONAL QUALITIES -->
+      <div class="section-card">
+        <h2>PROFESSIONAL QUALITIES</h2>
+        <div class="likert-item">
+          <div class="q-text">1. [The lecturer have a thorough grasp of the subject / Pensyarah mempunyai penguasaan yang mendalam terhadap subjek.]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q15" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q15" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q15" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q15" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q15" value="5" /> 5</label>
+          </div>
+        </div>
+        <div class="likert-item">
+          <div class="q-text">2. [The lecturer prepared for the class / Pensyarah bersedia sebelum memulakan kelas]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q16" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q16" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q16" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q16" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q16" value="5" /> 5</label>
+          </div>
+        </div>
+        <div class="likert-item">
+          <div class="q-text">3. [The lecturer have a professional demeanour / Pensyarah menunjukkan sikap professional sepanjang masa.]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q17" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q17" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q17" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q17" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q17" value="5" /> 5</label>
+          </div>
+        </div>
+        <div class="likert-item">
+          <div class="q-text">4. [Lecturer shows respect for all students and always behave fairly / Pensyarah menunjukkan rasa hormat terhadap semua pelajar dan sentiasa berlaku adil]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q18" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q18" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q18" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q18" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q18" value="5" /> 5</label>
+          </div>
+        </div>
+        <div class="likert-item">
+          <div class="q-text">5. TIME USAGE [The length of the class is appropriate / Tempoh masa kelas adalah sesuai.]</div>
+          <span class="scale-note">1 = Strongly Disagree / Sangat Tidak Setuju &nbsp;|&nbsp; 5 = Strongly Agree / Sangat Setuju</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q19" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q19" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q19" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q19" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q19" value="5" /> 5</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. OVERALL EVALUATION -->
+      <div class="section-card">
+        <h2>OVERALL EVALUATION / PENILAIAN KESELURUHAN</h2>
+        <div class="likert-item">
+          <div class="q-text">[Overall I am satisfied with the course I have studied / Secara keseluruhan saya berpuas hati dengan kursus yang saya pelajari]</div>
+          <span class="scale-note">1 = Very Dissatisfied / Sangat Tidak Berpuas Hati &nbsp;|&nbsp; 5 = Very Satisfied / Sangat Berpuas Hati</span>
+          <div class="options">
+            <label class="opt"><input type="radio" name="q20" value="1" required /> 1</label>
+            <label class="opt"><input type="radio" name="q20" value="2" /> 2</label>
+            <label class="opt"><input type="radio" name="q20" value="3" /> 3</label>
+            <label class="opt"><input type="radio" name="q20" value="4" /> 4</label>
+            <label class="opt"><input type="radio" name="q20" value="5" /> 5</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- PANDANGAN TAMBAHAN -->
       <div class="section-card">
         <h2>Pandangan Tambahan</h2>
         <div class="field">
@@ -189,24 +428,37 @@
 
   <script>
     const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwDBvsxQrLRixi5mgvhuucscznlgZdYoFNWRY1OnyiW52NTLIT8zPu5DH0N-Gf2t5M6NQ/exec';
+    const form = document.getElementById('evalForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const statusEl = document.getElementById('status');
 
-    const sections = [
-      {
-        title: 'ASSISTANCE TO STUDENT',
-        lowLabel: 'Strongly Disagree / Sangat Tidak Setuju',
-        highLabel: 'Strongly Agree / Sangat Setuju',
-        items: [
-          { id: 'q1', text: '1. [The lecturer actively invite questions / Pensyarah menggalakkan pelajar bertanya soalan]' },
-          { id: 'q2', text: '2. [The lecturer answer questions posed clearly / Pensyarah menjawab soalan yang dikemukan dengan jelas]' },
-          { id: 'q3', text: '3. [The lecturer provides assistance when needed / Pensyarah memberikan bantuan apabila diperlukan]' },
-          { id: 'q4', text: '4. [The lecturer provide time for follow-up / Pensyarah menyediakan masa untuk sesi suslan]' },
-          { id: 'q5', text: '5. [The lecturer provide reference materials or lecturer notes / Pensyarah menyediakan bahan rujukan atau nota kuliah]' }
-        ]
-      },
-      {
-        title: 'CLASSROOM MANAGEMENT',
-        lowLabel: 'Strongly Disagree / Sangat Tidak Setuju',
-        highLabel: 'Strongly Agree / Sangat Setuju',
-        items: [
-          { id: 'q6', text: '1. [The class begin on time / Kelas dimulakan tepat pada masanya]' },
-          { id: 'q7', text: '2. [All equipment and facilities working properly / Segala peralatan dan kemudahan berfungsi dengan
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      statusEl.className = '';
+      statusEl.textContent = 'Sedang menghantar data...';
+
+      const formData = new FormData(form);
+      const payload = Object.fromEntries(formData.entries());
+
+      try {
+        await fetch(SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+
+        statusEl.className = 'ok';
+        statusEl.textContent = 'Terima kasih! Penilaian anda telah direkodkan ke dalam sistem.';
+        form.reset();
+      } catch (err) {
+        statusEl.className = 'err';
+        statusEl.textContent = 'Ralat berlaku semasa menghantar: ' + err.message;
+      } finally {
+        submitBtn.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
