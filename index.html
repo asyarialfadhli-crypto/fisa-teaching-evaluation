@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teaching Evaluation - FISA</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --primary: #0f5132;
+      --primary-hover: #0b3d26;
+      --border: #d8dee9;
+      --text: #1f2937;
+      --muted: #6b7280;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 860px;
+      margin: 32px auto;
+      padding: 0 16px;
+    }
+    .header-card, .section-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    }
+    .header-card {
+      border-top: 6px solid var(--primary);
+    }
+    h1 { margin: 0 0 6px; font-size: 1.5rem; color: var(--primary); }
+    .subtitle { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    h2 {
+      margin: 0 0 16px;
+      font-size: 1.1rem;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      color: var(--primary);
+    }
+    .field { margin-bottom: 16px; }
+    label.field-label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      background: #fff;
+    }
+    .likert-item {
+      padding: 14px 0;
+      border-bottom: 1px dashed #e5e7eb;
+    }
+    .likert-item:last-child { border-bottom: none; }
+    .q-text { font-weight: 500; margin-bottom: 10px; }
+    .scale-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .scale-note { font-size: 0.8rem; color: var(--muted); }
+    .options {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .opt {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    button {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: var(--primary-hover); }
+    button:disabled { opacity: 0.6; cursor: not-allowed; }
+    #status {
+      margin-top: 14px;
+      font-weight: 600;
+    }
+    .ok { color: #0f5132; }
+    .err { color: #b91c1c; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header-card">
+      <h1>TEACHING EVALUATION (PENILAIAN PENSYARAH)</h1>
+      <p class="subtitle">Faculty of Islamic Studies and Arabic Language (FISA) — Skala: 1 (Sangat Tidak Setuju / Sangat Tidak Berpuas Hati) hingga 5 (Sangat Setuju / Sangat Berpuas Hati)</p>
+    </div>
+
+    <form id="evalForm">
+      <div class="section-card">
+        <h2>Maklumat Sesi &amp; Subjek</h2>
+        <div class="field">
+          <label class="field-label" for="sesi">Sila Pilih Sesi Akademik Anda *</label>
+          <select id="sesi" name="sesi" required>
+            <option value="">-- Pilih Sesi Akademik --</option>
+            <option>SEPT 2025</option>
+            <option>JAN 2026</option>
+            <option>MEI 2026</option>
+            <option>SEPT 2026</option>
+            <option>JAN 2027</option>
+            <option>MEI 2027</option>
+            <option>SEPT 2027</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="subjek">Sila pilih subjek anda *</label>
+          <select id="subjek" name="subjek" required>
+            <option value="">-- Pilih Subjek --</option>
+            <option>DIS1133 ASAS AKIDAH</option>
+            <option>DIS1113 FIQH AL-IBADAT</option>
+            <option>DIT1113 BASIC COMPUTER CONCEPT</option>
+            <option>ENG1113 ENGLISH PROFICIENCY 1</option>
+            <option>MPU2163 PENGHAYATAN ETIKA DAN PERADABAN</option>
+            <option>DIS1123 PENGANTAR BAHASA ARAB</option>
+            <option>DIS1223 TAJWID DAN HIFZ AL-QURAN 1</option>
+            <option>DIS1243 ULUM AL-HADITH 1</option>
+            <option>MPU2322 INTEGRITI DAN ANTI RASUAH</option>
+            <option>DIS1213 TASAWUF ISLAMI</option>
+            <option>ENG1213 ENGLISH PROFICIENCY 2</option>
+            <option>DIS1233 ULUM AL-QURAN 1</option>
+            <option>MPU2222 BUSINESS ETIQUETTE</option>
+            <option>DIS1313 USUL FIQH</option>
+            <option>DIS1323 HIFZ AL-QURAN 2</option>
+            <option>DIS2113 ADAB DAN NUSUS</option>
+            <option>DIS2123 DIRASAT SORFIYYAH</option>
+            <option>DIS2133 FIQH AL-MAWARITH</option>
+            <option>DIS2153 ARUDH DAN QAFIAH</option>
+            <option>MPU2412 COMMUNITY SERVICES</option>
+            <option>DIS2223 FIQH MUAMALAT 1</option>
+            <option>DIS2313 BALAGHAH</option>
+            <option>DPBA3723 ENTREPRENEURSHIP</option>
+            <option>DIS2333 FATWA DAN ISU-ISU SEMASA</option>
+            <option>DIS2283 SIRAH</option>
+            <option>DIS2233 DIRASAT NASSIYYAH FI ILM AN-NAHWI</option>
+            <option>DIS2293 DA'WAH</option>
+            <option>DIS2253 ULUM AL-QURAN 2</option>
+            <option>DIS2263 ULUM AL-HADITH 2</option>
+            <option>DIS2273 FIQH MUAMALAT 2</option>
+            <option>DIS3116 INDUSTRIAL TRAINING</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="questionsContainer"></div>
+
+      <div class="section-card">
+        <h2>Pandangan Tambahan</h2>
+        <div class="field">
+          <label class="field-label" for="pandangan">Please give your opinion about the lecturer / Sila berikan pandangan anda terhadap pensyarah</label>
+          <textarea id="pandangan" name="pandangan" rows="4" placeholder="Tulis pandangan atau cadangan anda di sini..."></textarea>
+        </div>
+        <button type="submit" id="submitBtn">Hantar Penilaian</button>
+        <div id="status"></div>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwDBvsxQrLRixi5mgvhuucscznlgZdYoFNWRY1OnyiW52NTLIT8zPu5DH0N-Gf2t5M6NQ/exec';
+
+    const sections = [
+      {
+        title: 'ASSISTANCE TO STUDENT',
+        lowLabel: 'Strongly Disagree / Sangat Tidak Setuju',
+        highLabel: 'Strongly Agree / Sangat Setuju',
+        items: [
+          { id: 'q1', text: '1. [The lecturer actively invite questions / Pensyarah menggalakkan pelajar bertanya soalan]' },
+          { id: 'q2', text: '2. [The lecturer answer questions posed clearly / Pensyarah menjawab soalan yang dikemukan dengan jelas]' },
+          { id: 'q3', text: '3. [The lecturer provides assistance when needed / Pensyarah memberikan bantuan apabila diperlukan]' },
+          { id: 'q4', text: '4. [The lecturer provide time for follow-up / Pensyarah menyediakan masa untuk sesi suslan]' },
+          { id: 'q5', text: '5. [The lecturer provide reference materials or lecturer notes / Pensyarah menyediakan bahan rujukan atau nota kuliah]' }
+        ]
+      },
+      {
+        title: 'CLASSROOM MANAGEMENT',
+        lowLabel: 'Strongly Disagree / Sangat Tidak Setuju',
+        highLabel: 'Strongly Agree / Sangat Setuju',
+        items: [
+          { id: 'q6', text: '1. [The class begin on time / Kelas dimulakan tepat pada masanya]' },
+          { id: 'q7', text: '2. [All equipment and facilities working properly / Segala peralatan dan kemudahan berfungsi dengan
